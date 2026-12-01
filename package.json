@@ -18,7 +18,7 @@
     "playwright": "^1.65.1",
     "postcss": "8.5.33",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "dependencies": {
     "basecoat-css": "1.1.0"
