@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       basecoat-css:
-        specifier: 1.1.0
-        version: 1.1.0
+        specifier: 1.5.2
+        version: 1.5.2
     devDependencies:
       '@fullhuman/postcss-purgecss':
         specifier: 9.1.0
@@ -294,8 +294,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  basecoat-css@1.1.0:
-    resolution: {integrity: sha512-qQ25lbkdXiBQd8uBd4juOX1y2ut+Ww4Aaa7EwO9Is/jd143Ze/eRULQdJmiwAwzKKqkxtvg9YTJg79xXz2nLeg==}
+  basecoat-css@1.5.2:
+    resolution: {integrity: sha512-zjiFnRRMd+H5n9wX0k7eoIVT7Z1cUIKSCTimCealL71Po03Fp5crbo2bpxSqGcDhit+lPv2JtIIS6Q2DGiwtnQ==}
 
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
@@ -716,7 +716,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  basecoat-css@1.1.0: {}
+  basecoat-css@1.5.2: {}
 
   braces@3.0.3:
     dependencies:
