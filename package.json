@@ -15,7 +15,7 @@
   "packageManager": "pnpm@11.28.13",
   "devDependencies": {
     "@fullhuman/postcss-purgecss": "9.1.0",
-    "playwright": "^1.65.1",
+    "playwright": "^1.66.1",
     "postcss": "8.5.33",
     "typescript": "^7.0.2",
     "vite": "^8.3.8"
